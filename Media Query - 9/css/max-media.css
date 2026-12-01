@@ -1,0 +1,29 @@
+@media (max-width: 1399px) {
+    .w-xl-5 {
+        width: 20%;
+    }
+}
+
+@media (max-width: 1199px) {
+    .w-lg-4 {
+        width: 25%;
+    }
+}
+
+@media (max-width: 991px) {
+    .w-md-3 {
+        width: 33.33%;
+    }
+}
+
+@media (max-width: 767px) {
+    .w-sm-3 {
+        width: 50%;
+    }
+}
+
+@media (max-width: 575px) {
+    .w-xs-3 {
+        width: 100%;
+    }
+}
