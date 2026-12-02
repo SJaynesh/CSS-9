@@ -1,0 +1,128 @@
+@media (max-width : 1399px) {
+    .navbar {
+        width: 96%;
+
+        padding: 0 20px;
+
+        gap: 16px;
+    }
+
+    .logo img {
+        width: 90px;
+
+        gap: 5px;
+    }
+
+    .nav-link {
+        padding: 10px;
+
+        font-size: 15px;
+        letter-spacing: 0.5px;
+
+        border-radius: 10px;
+    }
+
+    .nav-action {
+        gap: 3px;
+    }
+
+    .icon-btn {
+        height: 35px;
+        width: 35px;
+
+        font-size: 18px;
+    }
+
+    .lang-btn {
+        height: 35px;
+
+        padding: 3px 10px;
+
+        font-size: 15px;
+    }
+
+    .language-menu {
+        margin-top: 30px;
+
+        gap: 15px;
+
+        padding: 18px;
+
+        border-radius: 10px;
+    }
+
+    .language-group {
+        gap: 16px;
+    }
+
+    .language-option {
+        padding: 8px;
+
+        font-size: 14px;
+
+        border-radius: 08px;
+    }
+
+    .profile {
+        height: 28px;
+        width: 28px;
+    }
+
+    .join-btn {
+        height: 38px;
+
+        padding: 6px 12px;
+
+        border-radius: 08px;
+
+        font-size: 15px;
+    }
+}
+
+@media (max-width : 1199px) {
+    .navbar2 {
+        visibility: visible;
+    }
+
+    .navbar {
+        display: none;
+    }
+}
+
+@media (max-width : 991px) {}
+
+@media (max-width : 767px) {}
+
+@media (max-width : 575px) {
+
+    .navbar2 {
+        padding: 0 5px;
+    }
+
+    .menu-btn {
+        padding: 8px 10px;
+
+        font-size: 14px;
+
+        letter-spacing: 0px;
+
+        border-radius: 8px;
+
+    }
+
+    .logo img {
+        width: 80px;
+    }
+
+    .nav-action2 {
+        gap: 2px;
+    }
+
+    .icon-btn {
+        height: 25px;
+        width: 25px;
+
+        font-size: 16px;
+
+    }
+}
