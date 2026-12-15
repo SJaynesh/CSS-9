@@ -369,7 +369,8 @@ body {
     margin-top: -78px;
     /* padding-top: 78px; */
 
-    padding: 178px 0 0 60px;
+    padding: 178px 0 20px 60px;
+
 
     background-image: url("https://m.media-amazon.com/images/S/sonata-images-prod/PV_IN_ChaarYaar_S1_JP26_HuggingArt/e2212a12-5635-4fed-a270-24917bbd82a2._UR3840,1440_SX2880_FMavif_PQ65_.jpeg");
     background-size: cover;
@@ -383,19 +384,22 @@ body {
 }
 
 .hero-movie {
-    width: 500px;
+    width: 100%;
+    max-width: 500px;
     margin-bottom: 20px;
 }
 
 .hero-available {
     color: #37F1A3;
+    font-size: 16px;
     font-weight: 600;
     letter-spacing: 0.5px;
     margin-bottom: 20px;
 }
 
 .hero-derscription {
-    width: 740px;
+    width: 100%;
+    max-width: 740px;
 
     font-size: 20px;
 
@@ -407,6 +411,7 @@ body {
 .all-btn {
     display: flex;
     align-items: center;
+    flex-wrap: wrap;
     margin-bottom: 20px;
 }
 
@@ -500,14 +505,15 @@ body {
 }
 
 .movie {
-    display: flex;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
     gap: 20px;
     margin-top: 20px;
 }
 
 .card {
     height: 150px;
-    width: 300px;
+    width: 100%;
 
 
     border-radius: 14px;
